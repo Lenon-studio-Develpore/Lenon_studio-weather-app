@@ -1,0 +1,5 @@
+{
+  "name": "Hava Durumu Pro",
+  "description": "OpenWeatherMap API kullanan kaliteli hava durumu uygulamasÄ±",
+  "requestFramePermissions": ["geolocation"]
+}
